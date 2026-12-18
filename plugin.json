@@ -1,0 +1,17 @@
+{
+  "name": "mkt-referral-viral-loop-design",
+  "displayName": "Thiết kế cơ chế giới thiệu bạn bè (Referral) và vòng lặp lan truyền",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mkt-referral-viral-loop-design",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thiết kế cơ chế giới thiệu bạn bè (Referral) và vòng lặp lan truyền - Xây dựng chương trình Tiếp thị truyền miệng (Referral Program) và Vòng lặp lan truyền | AI Skill SEO & Thương hiệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill mkt-referral-viral-loop-design cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho mkt-referral-viral-loop-design"
+  ]
+}
